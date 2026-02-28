@@ -1,0 +1,7 @@
+{
+  "name": "Trucking Reservation System",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
